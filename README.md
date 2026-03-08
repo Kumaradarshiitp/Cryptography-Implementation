@@ -14,8 +14,11 @@ The objective of this project is to implement symmetric cryptography to understa
 
 ## Methodology
 1.Key Generation:Generated a cryptographically secure, random master key using the Fernet module.
+
 2.Data Preparation:Defined a sensitive plaintext byte-string representing internal internship data.
+
 3.Encryption:Passed the plaintext through the Fernet cipher suite using the generated key, resulting in scrambled ciphertext.
+
 4.Decryption:Utilized the same symmetric key to decrypt the ciphertext, successfully restoring the original plaintext message.
 
 ## Conclusion
